@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  graduation-api:
+    build: .
+    container_name: graduation-api
+
+    ports:
+      - "8000:8000"
+
+    restart: always

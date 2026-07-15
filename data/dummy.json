@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "BERT Sentiment Analysis",
+    "category": "NLP",
+    "difficulty": "Intermediate",
+    "github": "https://github.com/example/bert",
+
+    "paper": "Attention Is All You Need",
+
+    "dataset": "IMDB Reviews",
+
+    "model": "bert-base-uncased",
+
+    "readme": "This project performs sentiment analysis using BERT.",
+
+    "improvements": [
+      "Use RoBERTa",
+      "Add Explainability",
+      "Deploy on HuggingFace"
+    ],
+
+    "roadmap": [
+      "Collect Dataset",
+      "Train Model",
+      "Evaluate",
+      "Deploy API"
+    ]
+  },
+
+  {
+    "id": 2,
+    "title": "YOLO Object Detection",
+    "category": "CV",
+    "difficulty": "Advanced",
+    "github": "https://github.com/example/yolo",
+
+    "paper": "YOLOv8",
+
+    "dataset": "COCO",
+
+    "model": "YOLOv8",
+
+    "readme": "Object Detection Project",
+
+    "improvements": [
+      "TensorRT",
+      "ONNX"
+    ],
+
+    "roadmap": [
+      "Prepare Images",
+      "Train",
+      "Test",
+      "Deploy"
+    ]
+  }
+]
